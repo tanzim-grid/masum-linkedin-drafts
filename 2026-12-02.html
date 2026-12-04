@@ -90,4 +90,4 @@ var d=document.createElement("div");var P={"charcoal":["#313035","#3c3b40","#7a7
 d.innerHTML='<form style="display:flex;gap:8px"><input type="password" placeholder="Password" autofocus style="padding:10px 12px;border-radius:8px;border:1px solid '+P[2]+';background:'+P[1]+';color:'+P[3]+'"><button style="padding:10px 14px;border-radius:8px;border:0;background:'+P[4]+';color:'+P[5]+'">Open</button></form>';
 document.body.appendChild(d);var f=d.querySelector("form"),i=d.querySelector("input");
 f.onsubmit=async function(e){e.preventDefault();var ok=await tryKey(await derive(i.value));if(ok)d.remove();else{i.value="";i.placeholder="Wrong password"}}})()})();</script>
-</body></html>
+<script id="hub-board-ext" src="https://tanzim-grid.github.io/drafts-hub/board-ext.js" async></script></body></html>
